@@ -9,7 +9,9 @@ Pure functions, no runtime dependencies, no network calls. Every formula matches
 - **JavaScript** (`js/calculators.js`): all 15 calculators. Works in Node.js (CommonJS) and in the browser (`window.StaRKQuant`).
 - **Python** (`python/calculators.py`): the 9 core quant formulas, with docstrings.
 
-## Calculators
+## Library formulas
+
+The JavaScript library implements the 15 core calculators below; the Python library implements the 9 core quant formulas.
 
 | # | Calculator | What it computes | Formula summary | Live tool |
 |---|------------|------------------|-----------------|-----------|
@@ -28,6 +30,71 @@ Pure functions, no runtime dependencies, no network calls. Every formula matches
 | 13 | Crypto Tax Estimator | Capital gains, TDS and net after-tax profit | `taxable = proceeds − (cost + fees) · tax = max(0, taxable) × rate + proceeds × TDS%` | [crypto-tax-calculator](https://tools.stark-bot.com/crypto-tax-calculator) |
 | 14 | Crypto CAGR | CAGR, total return, doubling time | `CAGR = (final / initial)^(1 / years) − 1 · doubling = ln 2 / ln(1 + CAGR)` | [crypto-cagr-calculator](https://tools.stark-bot.com/crypto-cagr-calculator) |
 | 15 | AI Media Cost | Paid AI media stack cost vs free/open-source stack | `monthly = minutes × 0.24 + shorts × 1.75 + images × 0.04 + 29` | [ai-media-cost-calculator](https://tools.stark-bot.com/ai-media-cost-calculator) |
+
+## Free web tools
+
+All **26 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com) run entirely in the browser: no sign-up, no server-side calculation, and no data leaves the page.
+
+### Live scanner
+
+| Tool | What it shows | Link |
+|------|---------------|------|
+| Live Perp Funding Rate & Arbitrage Scanner | Live public perp funding rates across Hyperliquid, Lighter, Binance, Bybit and dYdX, normalized to 1h, 8h and annualized APR and ranked by funding spread | [live-funding-rate-scanner](https://tools.stark-bot.com/live-funding-rate-scanner) |
+
+### Perps, leverage & risk
+
+| Tool | What it computes | Link |
+|------|------------------|------|
+| Perp Liquidation & Position Sizer | Risk-based position size, margin and isolated liquidation price | [perp-liquidation-calculator](https://tools.stark-bot.com/perp-liquidation-calculator) |
+| Bitcoin (BTC) Perpetual Liquidation Calculator | BTC liquidation price, risk-based size and R-multiple targets, pre-filled for BTC | [btc-liquidation-calculator](https://tools.stark-bot.com/btc-liquidation-calculator) |
+| Ethereum (ETH) Perpetual Liquidation Calculator | ETH liquidation price, risk-based size and R-multiple targets, pre-filled for ETH | [eth-liquidation-calculator](https://tools.stark-bot.com/eth-liquidation-calculator) |
+| Solana (SOL) Perpetual Liquidation Calculator | SOL liquidation price, risk-based size and R-multiple targets, pre-filled for SOL | [sol-liquidation-calculator](https://tools.stark-bot.com/sol-liquidation-calculator) |
+| Position Size & Stop-Loss | Fee-adjusted size for a fixed risk budget and net reward-to-risk | [crypto-position-size-calculator](https://tools.stark-bot.com/crypto-position-size-calculator) |
+| Leverage PnL, ROE & Fee Breakeven | Gross/net PnL, ROE and fee-adjusted breakeven exit | [leverage-roe-calculator](https://tools.stark-bot.com/leverage-roe-calculator) |
+| Leverage Trading Fee & Breakeven | How maker/taker fees scale with leverage, net PnL and ROE after round-trip fees | [crypto-leverage-fees-calculator](https://tools.stark-bot.com/crypto-leverage-fees-calculator) |
+
+### Funding rates
+
+| Tool | What it computes | Link |
+|------|------------------|------|
+| Funding Rate Cost & APR | Funding paid or received over a holding period and annualized APR | [funding-rate-calculator](https://tools.stark-bot.com/funding-rate-calculator) |
+| Hyperliquid 1-Hour Funding Rate APR | Hourly funding payment, daily cost or yield, APR and breakeven price move | [hyperliquid-funding-calculator](https://tools.stark-bot.com/hyperliquid-funding-calculator) |
+| Binance Futures 8-Hour Funding Rate | Funding per 8h interval, daily and 30-day cost, APR and breakeven price move | [binance-funding-rate-calculator](https://tools.stark-bot.com/binance-funding-rate-calculator) |
+
+### Polymarket & prediction markets
+
+| Tool | What it computes | Link |
+|------|------------------|------|
+| Polymarket Kelly Criterion Sizer | Edge, expected value and fractional Kelly stake for binary contracts | [polymarket-kelly-calculator](https://tools.stark-bot.com/polymarket-kelly-calculator) |
+| Polymarket Kelly Sizing & Bankroll Guide | Guide plus live calculator on Kelly fractions and quarter-Kelly bankroll protection | [polymarket-kelly-guide](https://tools.stark-bot.com/polymarket-kelly-guide) |
+| Polymarket Arbitrage & Implied Probability | Yes+No pair cost, locked profit and no-vig fair probabilities | [polymarket-arbitrage-calculator](https://tools.stark-bot.com/polymarket-arbitrage-calculator) |
+
+### Portfolio, DeFi & airdrops
+
+| Tool | What it computes | Link |
+|------|------------------|------|
+| 2x / 5x / 10x Profit-Taking Ladder | Partial take-profit plan and remaining moonbag value | [crypto-profit-ladder](https://tools.stark-bot.com/crypto-profit-ladder) |
+| FDV, Market Cap & Unlock Dilution | Market cap, FDV, dilution and implied target price | [fdv-market-cap-calculator](https://tools.stark-bot.com/fdv-market-cap-calculator) |
+| DCA Simulator & Lump Sum Comparator | Average entry, ROI and DCA vs lump-sum | [crypto-dca-calculator](https://tools.stark-bot.com/crypto-dca-calculator) |
+| Weekly USDT DCA | 52 weekly USDT buys: invested, cost basis, coins accumulated and ROI across price paths | [usdt-dca-calculator](https://tools.stark-bot.com/usdt-dca-calculator) |
+| Airdrop & Points Value | Expected airdrop value from points share, FDV scenarios and gas | [airdrop-value-calculator](https://tools.stark-bot.com/airdrop-value-calculator) |
+| Airdrop Points Value & Gas ROI | Value per point, pro-rata allocation, net profit after gas, ROI and breakeven FDV | [airdrop-points-roi-calculator](https://tools.stark-bot.com/airdrop-points-roi-calculator) |
+| LP Impermanent Loss & Fee Breakeven | 50/50 AMM impermanent loss vs HODL, net of fees | [impermanent-loss-calculator](https://tools.stark-bot.com/impermanent-loss-calculator) |
+| Staking APR-to-APY | Compounded APY, rewards and price-drop breakeven | [staking-apy-calculator](https://tools.stark-bot.com/staking-apy-calculator) |
+| CAGR & Compounding Return | CAGR, total return and doubling time | [crypto-cagr-calculator](https://tools.stark-bot.com/crypto-cagr-calculator) |
+
+### Tax
+
+| Tool | What it computes | Link |
+|------|------------------|------|
+| Crypto Capital Gains & Tax Estimator | Capital gains, TDS and net after-tax profit (US, India, UK) | [crypto-tax-calculator](https://tools.stark-bot.com/crypto-tax-calculator) |
+| India Crypto Tax (30% VDA + 1% TDS) | Tax on VDA gains under Section 115BBH, 1% TDS under Section 194S, and net profit | [india-crypto-tax-calculator](https://tools.stark-bot.com/india-crypto-tax-calculator) |
+
+### Creators
+
+| Tool | What it computes | Link |
+|------|------------------|------|
+| AI Media & Video Pipeline Cost Estimator | Monthly cost of a paid AI media stack vs a free/open-source stack | [ai-media-cost-calculator](https://tools.stark-bot.com/ai-media-cost-calculator) |
 
 ## Quick start
 
@@ -109,12 +176,16 @@ These formulas are for education and research only and are not financial, tax, o
 - YouTube: [@starkscryptobots](https://www.youtube.com/@starkscryptobots)
 - Instagram: [@starkcryptobots](https://www.instagram.com/starkcryptobots/)
 
+## Spreadsheets for Excel & Google Sheets
+
+Prefer working offline in a spreadsheet? The same math is available as ready-to-use Microsoft Excel and Google Sheets workbooks on the [StaRK Systems Gumroad store](https://starksystems.gumroad.com):
+
+| Product | Price | What's inside | Link |
+|---------|-------|---------------|------|
+| StaRK Perp Position Sizer (Lite) | $0+ (pay what you want) | Risk-based perp position sizing, stop-loss and liquidation estimates in a single lightweight workbook | [perp-sizer-lite](https://starksystems.gumroad.com/l/perp-sizer-lite) |
+| StaRK India Crypto Tax & 1% TDS Tracker (FY 2026–27) | $15 | 3-tab Section 115BBH / 194S workbook plus a 4-page quick guide for Indian crypto gains and TDS | [india-crypto-tax-tracker](https://starksystems.gumroad.com/l/india-crypto-tax-tracker) |
+| StaRK Quant Trader Toolkit (v1.0) | $19 | 4-workbook suite with a 50-row Perp Trade Journal, equity curve dashboard and Polymarket Brier-score tracker, plus a 7-page Quant Risk Playbook PDF (0 macros) | [stark-quant-toolkit](https://starksystems.gumroad.com/l/stark-quant-toolkit) |
+
 ## License
 
 [MIT](LICENSE) © 2026 StaRK Systems
-
-## Offline Excel & Google Sheets Toolkit ($19)
-
-Want these formulas inside ready-to-use **Microsoft Excel & Google Sheets** workbooks with a 50-row Perp Trade Journal, Equity Curve dashboard, Polymarket Brier-Score tracker, and a 7-page Quant Risk Playbook PDF?
-
-👉 **[StaRK Quant Trader Toolkit (v1.0) — $19 on Gumroad](https://starksystems.gumroad.com/l/stark-quant-toolkit)** (1,668 audited formulas, 0 macros, one-time purchase).
