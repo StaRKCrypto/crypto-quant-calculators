@@ -8,7 +8,7 @@ Zero-dependency JavaScript & Python formulas for crypto perpetuals, prediction m
 > Every StaRK Systems spreadsheet in one download: **all 8 Excel/Google Sheets workbooks + 4 PDF playbooks** (perps, funding arb, Polymarket, India crypto tax). Bought separately, the 5 products cost $60.
 > **[→ Get the All-Access Quant Bundle on Gumroad](https://starksystems.gumroad.com/l/all-access-quant-bundle)**
 >
-> **Cross-venue funding arb:** compare live perp funding across Hyperliquid, Lighter, Binance, Bybit and dYdX, normalized to 1h, 8h and APR → [Live Perp Funding Rate & Arbitrage Scanner](https://tools.stark-bot.com/live-funding-rate-scanner)
+> **Cross-venue funding arb:** match every perp listed on 2+ venues and rank the best delta-neutral long/short pairs by net APR after fees → [Live Cross-Venue Perp Funding Arbitrage Matrix](https://tools.stark-bot.com/live-funding-arb-matrix) (1,262 markets, 263 matched cross-venue pairs)
 
 Pure functions, no runtime dependencies, no network calls. Every formula matches the live calculator it links to, so results are identical to [tools.stark-bot.com](https://tools.stark-bot.com).
 
@@ -39,16 +39,19 @@ The JavaScript library implements the 15 core calculators below; the Python libr
 
 ## Free web tools
 
-All **37 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com), including **4 live browser scanners**, run entirely in the browser: no sign-up, no server-side calculation, and no data leaves the page.
+All **40+ free tools** at [tools.stark-bot.com](https://tools.stark-bot.com), including **5 live browser scanners**, run entirely in the browser: no sign-up, no server-side calculation, and no data leaves the page.
 
 ### Live browser scanners
 
-| Tool | What it shows | Link |
-|------|---------------|------|
-| Live Liquidation Risk & Crowding Scanner | 0–100 squeeze-risk scores from live funding APR, OI / 24h volume and spot-perp basis across Hyperliquid, Bybit, Lighter and dYdX v4 (450+ perp markets, $14B+ live OI) | [live-liquidation-risk-scanner](https://tools.stark-bot.com/live-liquidation-risk-scanner) |
-| Live Perp Funding Rate & Arbitrage Scanner (Cross-Venue Funding Arb) | Cross-venue funding matrix: live public perp funding rates across Hyperliquid, Lighter, Binance, Bybit and dYdX, normalized to 1h, 8h and annualized APR and ranked by funding spread | [live-funding-rate-scanner](https://tools.stark-bot.com/live-funding-rate-scanner) |
-| Live Perp OI & Basis Scanner | Live open interest, 24h volume and spot-perp basis (contango/backwardation) across perp venues | [perp-oi-basis-scanner](https://tools.stark-bot.com/perp-oi-basis-scanner) |
-| Live Polymarket Arbitrage & Certainty Yield Scanner | Live Polymarket order books scanned for multi-outcome Dutch-book mispricings and 90–99¢ near-expiry certainty yields | [polymarket-live-scanner](https://tools.stark-bot.com/polymarket-live-scanner) |
+**5 live scanners**, all free and running in your browser:
+
+| # | Tool | What it shows | Link |
+|---|------|---------------|------|
+| 1 | **Live Cross-Venue Perp Funding Arbitrage Matrix** 🆕 | Matches every perp listed on 2+ of Hyperliquid, Bybit, Lighter and dYdX v4 (**1,262 markets, 263 matched cross-venue pairs**) and ranks the best delta-neutral long/short pair per symbol by gross and net spread APR after maker/taker fees, with fee break-even hours and daily/monthly USD yield | [live-funding-arb-matrix](https://tools.stark-bot.com/live-funding-arb-matrix) |
+| 2 | Live Liquidation Risk & Crowding Scanner | 0–100 squeeze-risk scores from live funding APR, OI / 24h volume and spot-perp basis across Hyperliquid, Bybit, Lighter and dYdX v4 (450+ perp markets, $14B+ live OI) | [live-liquidation-risk-scanner](https://tools.stark-bot.com/live-liquidation-risk-scanner) |
+| 3 | Live Perp Funding Rate & Arbitrage Scanner (Cross-Venue Funding Arb) | Cross-venue funding matrix: live public perp funding rates across Hyperliquid, Lighter, Binance, Bybit and dYdX, normalized to 1h, 8h and annualized APR and ranked by funding spread | [live-funding-rate-scanner](https://tools.stark-bot.com/live-funding-rate-scanner) |
+| 4 | Live Perp OI & Basis Scanner | Live open interest, 24h volume and spot-perp basis (contango/backwardation) across perp venues | [perp-oi-basis-scanner](https://tools.stark-bot.com/perp-oi-basis-scanner) |
+| 5 | Live Polymarket Arbitrage & Certainty Yield Scanner | Live Polymarket order books scanned for multi-outcome Dutch-book mispricings and 90–99¢ near-expiry certainty yields | [polymarket-live-scanner](https://tools.stark-bot.com/polymarket-live-scanner) |
 
 ### Perps, leverage & risk
 
@@ -58,6 +61,7 @@ All **37 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com), inc
 | Bitcoin (BTC) Perpetual Liquidation Calculator | BTC liquidation price, risk-based size and R-multiple targets, pre-filled for BTC | [btc-liquidation-calculator](https://tools.stark-bot.com/btc-liquidation-calculator) |
 | Ethereum (ETH) Perpetual Liquidation Calculator | ETH liquidation price, risk-based size and R-multiple targets, pre-filled for ETH | [eth-liquidation-calculator](https://tools.stark-bot.com/eth-liquidation-calculator) |
 | Solana (SOL) Perpetual Liquidation Calculator | SOL liquidation price, risk-based size and R-multiple targets, pre-filled for SOL | [sol-liquidation-calculator](https://tools.stark-bot.com/sol-liquidation-calculator) |
+| Crypto Perp Liquidation Price Calculator (Cross & Isolated) | Liquidation price, distance to liquidation, bankruptcy price and margin-call buffer for longs and shorts on Hyperliquid, Bybit, Lighter and dYdX v4, cross or isolated margin | [crypto-perp-liquidation-price-calculator](https://tools.stark-bot.com/crypto-perp-liquidation-price-calculator) |
 | Hyperliquid Liquidation Price & Margin Calculator | Hyperliquid liquidation price for cross and isolated margin, position size and risk | [hyperliquid-liquidation-calculator](https://tools.stark-bot.com/hyperliquid-liquidation-calculator) |
 | Bybit USDT Perpetual Position Size Calculator | Bybit position size, stop-loss, risk-reward and fees for USDT perpetuals | [bybit-perp-position-size-calculator](https://tools.stark-bot.com/bybit-perp-position-size-calculator) |
 | Crypto Spot-Perp Basis & Cash-and-Carry APR | Basis in contango/backwardation and annualized cash-and-carry yield | [crypto-perp-basis-carry-calculator](https://tools.stark-bot.com/crypto-perp-basis-carry-calculator) |
@@ -80,6 +84,7 @@ All **37 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com), inc
 | Tool | What it computes | Link |
 |------|------------------|------|
 | Polymarket Kelly Criterion Sizer | Edge, expected value and fractional Kelly stake for binary contracts | [polymarket-kelly-calculator](https://tools.stark-bot.com/polymarket-kelly-calculator) |
+| Polymarket Kelly Criterion & Bankroll Bet Sizer | Exact YES/NO Kelly fraction, full, half and quarter Kelly stakes, EV, ROI, edge in bps, drawdown risk and multi-bet correlation adjustment | [polymarket-kelly-criterion-calculator](https://tools.stark-bot.com/polymarket-kelly-criterion-calculator) |
 | Polymarket Kelly Sizing & Bankroll Guide | Guide plus live calculator on Kelly fractions and quarter-Kelly bankroll protection | [polymarket-kelly-guide](https://tools.stark-bot.com/polymarket-kelly-guide) |
 | Polymarket Arbitrage & Implied Probability | Yes+No pair cost, locked profit and no-vig fair probabilities | [polymarket-arbitrage-calculator](https://tools.stark-bot.com/polymarket-arbitrage-calculator) |
 | Polymarket Multi-Outcome Dutch-Book Calculator | Checks whether the sum of Yes prices across outcomes is below $1.00 and sizes the locked-profit basket | [polymarket-dutch-book-calculator](https://tools.stark-bot.com/polymarket-dutch-book-calculator) |
