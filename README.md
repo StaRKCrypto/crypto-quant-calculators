@@ -4,6 +4,12 @@ Zero-dependency JavaScript & Python formulas for crypto perpetuals, prediction m
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> ### 🆕 StaRK All-Access Quant Bundle v1: $39 (save 35%)
+> Every StaRK Systems spreadsheet in one download: **all 8 Excel/Google Sheets workbooks + 4 PDF playbooks** (perps, funding arb, Polymarket, India crypto tax). Bought separately, the 5 products cost $60.
+> **[→ Get the All-Access Quant Bundle on Gumroad](https://starksystems.gumroad.com/l/all-access-quant-bundle)**
+>
+> **Cross-venue funding arb:** compare live perp funding across Hyperliquid, Lighter, Binance, Bybit and dYdX, normalized to 1h, 8h and APR → [Live Perp Funding Rate & Arbitrage Scanner](https://tools.stark-bot.com/live-funding-rate-scanner)
+
 Pure functions, no runtime dependencies, no network calls. Every formula matches the live calculator it links to, so results are identical to [tools.stark-bot.com](https://tools.stark-bot.com).
 
 - **JavaScript** (`js/calculators.js`): all 15 calculators. Works in Node.js (CommonJS) and in the browser (`window.StaRKQuant`).
@@ -40,7 +46,7 @@ All **37 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com), inc
 | Tool | What it shows | Link |
 |------|---------------|------|
 | Live Liquidation Risk & Crowding Scanner | 0–100 squeeze-risk scores from live funding APR, OI / 24h volume and spot-perp basis across Hyperliquid, Bybit, Lighter and dYdX v4 (450+ perp markets, $14B+ live OI) | [live-liquidation-risk-scanner](https://tools.stark-bot.com/live-liquidation-risk-scanner) |
-| Live Perp Funding Rate & Arbitrage Scanner | Live public perp funding rates across Hyperliquid, Lighter, Binance, Bybit and dYdX, normalized to 1h, 8h and annualized APR and ranked by funding spread | [live-funding-rate-scanner](https://tools.stark-bot.com/live-funding-rate-scanner) |
+| Live Perp Funding Rate & Arbitrage Scanner (Cross-Venue Funding Arb) | Cross-venue funding matrix: live public perp funding rates across Hyperliquid, Lighter, Binance, Bybit and dYdX, normalized to 1h, 8h and annualized APR and ranked by funding spread | [live-funding-rate-scanner](https://tools.stark-bot.com/live-funding-rate-scanner) |
 | Live Perp OI & Basis Scanner | Live open interest, 24h volume and spot-perp basis (contango/backwardation) across perp venues | [perp-oi-basis-scanner](https://tools.stark-bot.com/perp-oi-basis-scanner) |
 | Live Polymarket Arbitrage & Certainty Yield Scanner | Live Polymarket order books scanned for multi-outcome Dutch-book mispricings and 90–99¢ near-expiry certainty yields | [polymarket-live-scanner](https://tools.stark-bot.com/polymarket-live-scanner) |
 
@@ -193,6 +199,7 @@ Prefer working offline in a spreadsheet? The same math is available as ready-to-
 
 | Product | Price | What's inside | Link |
 |---------|-------|---------------|------|
+| **StaRK All-Access Quant Bundle v1** | **$39 (save 35%)** | **All 8 Excel/Google Sheets workbooks + 4 PDF playbooks from the 5 products above ($60 separately)** | [all-access-quant-bundle](https://starksystems.gumroad.com/l/all-access-quant-bundle) |
 | StaRK Perp Position Sizer (Lite) | $0+ (pay what you want) | Risk-based perp position sizing, stop-loss and liquidation estimates in a single lightweight workbook | [perp-sizer-lite](https://starksystems.gumroad.com/l/perp-sizer-lite) |
 | StaRK Polymarket & Prediction Market Edge Workbook | $12 | 6 linked sheets (1,297 live formulas, 0 macros, Excel + Google Sheets) for Polymarket edge, sizing and arbitrage math | [polymarket-edge-workbook](https://starksystems.gumroad.com/l/polymarket-edge-workbook) |
 | StaRK Perp Funding Arb & Delta-Neutral Tracker | $14 | Delta-neutral perp funding-rate arbitrage workbook plus a 5-page risk playbook for Hyperliquid, Lighter (0% fees), Bybit, dYdX v4 and Arcus | [perp-funding-arb-tracker](https://starksystems.gumroad.com/l/perp-funding-arb-tracker) |
