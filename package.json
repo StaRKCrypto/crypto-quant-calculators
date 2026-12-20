@@ -1,0 +1,46 @@
+{
+  "name": "stark-crypto-quant-calculators",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript & Python formulas for crypto perpetuals, prediction markets, DeFi, and portfolio risk — powering the free web calculators at tools.stark-bot.com.",
+  "main": "js/calculators.js",
+  "exports": {
+    ".": "./js/calculators.js"
+  },
+  "files": [
+    "js",
+    "python",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node js/test.js",
+    "test:python": "python3 -m unittest python/test_calculators.py"
+  },
+  "keywords": [
+    "crypto",
+    "quant",
+    "trading",
+    "perpetuals",
+    "liquidation",
+    "funding-rate",
+    "kelly-criterion",
+    "polymarket",
+    "impermanent-loss",
+    "dca",
+    "cagr",
+    "risk-management"
+  ],
+  "author": "StaRK Systems",
+  "license": "MIT",
+  "homepage": "https://tools.stark-bot.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StaRKCrypto/crypto-quant-calculators.git"
+  },
+  "bugs": {
+    "url": "https://github.com/StaRKCrypto/crypto-quant-calculators/issues"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
