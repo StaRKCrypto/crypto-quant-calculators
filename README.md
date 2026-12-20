@@ -33,13 +33,16 @@ The JavaScript library implements the 15 core calculators below; the Python libr
 
 ## Free web tools
 
-All **26 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com) run entirely in the browser: no sign-up, no server-side calculation, and no data leaves the page.
+All **37 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com), including **4 live browser scanners**, run entirely in the browser: no sign-up, no server-side calculation, and no data leaves the page.
 
-### Live scanner
+### Live browser scanners
 
 | Tool | What it shows | Link |
 |------|---------------|------|
+| Live Liquidation Risk & Crowding Scanner | 0–100 squeeze-risk scores from live funding APR, OI / 24h volume and spot-perp basis across Hyperliquid, Bybit, Lighter and dYdX v4 (450+ perp markets, $14B+ live OI) | [live-liquidation-risk-scanner](https://tools.stark-bot.com/live-liquidation-risk-scanner) |
 | Live Perp Funding Rate & Arbitrage Scanner | Live public perp funding rates across Hyperliquid, Lighter, Binance, Bybit and dYdX, normalized to 1h, 8h and annualized APR and ranked by funding spread | [live-funding-rate-scanner](https://tools.stark-bot.com/live-funding-rate-scanner) |
+| Live Perp OI & Basis Scanner | Live open interest, 24h volume and spot-perp basis (contango/backwardation) across perp venues | [perp-oi-basis-scanner](https://tools.stark-bot.com/perp-oi-basis-scanner) |
+| Live Polymarket Arbitrage & Certainty Yield Scanner | Live Polymarket order books scanned for multi-outcome Dutch-book mispricings and 90–99¢ near-expiry certainty yields | [polymarket-live-scanner](https://tools.stark-bot.com/polymarket-live-scanner) |
 
 ### Perps, leverage & risk
 
@@ -49,6 +52,9 @@ All **26 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com) run 
 | Bitcoin (BTC) Perpetual Liquidation Calculator | BTC liquidation price, risk-based size and R-multiple targets, pre-filled for BTC | [btc-liquidation-calculator](https://tools.stark-bot.com/btc-liquidation-calculator) |
 | Ethereum (ETH) Perpetual Liquidation Calculator | ETH liquidation price, risk-based size and R-multiple targets, pre-filled for ETH | [eth-liquidation-calculator](https://tools.stark-bot.com/eth-liquidation-calculator) |
 | Solana (SOL) Perpetual Liquidation Calculator | SOL liquidation price, risk-based size and R-multiple targets, pre-filled for SOL | [sol-liquidation-calculator](https://tools.stark-bot.com/sol-liquidation-calculator) |
+| Hyperliquid Liquidation Price & Margin Calculator | Hyperliquid liquidation price for cross and isolated margin, position size and risk | [hyperliquid-liquidation-calculator](https://tools.stark-bot.com/hyperliquid-liquidation-calculator) |
+| Bybit USDT Perpetual Position Size Calculator | Bybit position size, stop-loss, risk-reward and fees for USDT perpetuals | [bybit-perp-position-size-calculator](https://tools.stark-bot.com/bybit-perp-position-size-calculator) |
+| Crypto Spot-Perp Basis & Cash-and-Carry APR | Basis in contango/backwardation and annualized cash-and-carry yield | [crypto-perp-basis-carry-calculator](https://tools.stark-bot.com/crypto-perp-basis-carry-calculator) |
 | Position Size & Stop-Loss | Fee-adjusted size for a fixed risk budget and net reward-to-risk | [crypto-position-size-calculator](https://tools.stark-bot.com/crypto-position-size-calculator) |
 | Leverage PnL, ROE & Fee Breakeven | Gross/net PnL, ROE and fee-adjusted breakeven exit | [leverage-roe-calculator](https://tools.stark-bot.com/leverage-roe-calculator) |
 | Leverage Trading Fee & Breakeven | How maker/taker fees scale with leverage, net PnL and ROE after round-trip fees | [crypto-leverage-fees-calculator](https://tools.stark-bot.com/crypto-leverage-fees-calculator) |
@@ -60,6 +66,8 @@ All **26 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com) run 
 | Funding Rate Cost & APR | Funding paid or received over a holding period and annualized APR | [funding-rate-calculator](https://tools.stark-bot.com/funding-rate-calculator) |
 | Hyperliquid 1-Hour Funding Rate APR | Hourly funding payment, daily cost or yield, APR and breakeven price move | [hyperliquid-funding-calculator](https://tools.stark-bot.com/hyperliquid-funding-calculator) |
 | Binance Futures 8-Hour Funding Rate | Funding per 8h interval, daily and 30-day cost, APR and breakeven price move | [binance-funding-rate-calculator](https://tools.stark-bot.com/binance-funding-rate-calculator) |
+| Hyperliquid Funding Rate & Carry APR Calculator | Hyperliquid hourly funding payments and annualized carry APR | [hyperliquid-funding-rate-calculator](https://tools.stark-bot.com/hyperliquid-funding-rate-calculator) |
+| Lighter vs Hyperliquid Funding Arbitrage | Delta-neutral funding spread between Lighter (0% fees) and Hyperliquid, net carry and APR | [lighter-vs-hyperliquid-funding-arb](https://tools.stark-bot.com/lighter-vs-hyperliquid-funding-arb) |
 
 ### Polymarket & prediction markets
 
@@ -68,6 +76,8 @@ All **26 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com) run 
 | Polymarket Kelly Criterion Sizer | Edge, expected value and fractional Kelly stake for binary contracts | [polymarket-kelly-calculator](https://tools.stark-bot.com/polymarket-kelly-calculator) |
 | Polymarket Kelly Sizing & Bankroll Guide | Guide plus live calculator on Kelly fractions and quarter-Kelly bankroll protection | [polymarket-kelly-guide](https://tools.stark-bot.com/polymarket-kelly-guide) |
 | Polymarket Arbitrage & Implied Probability | Yes+No pair cost, locked profit and no-vig fair probabilities | [polymarket-arbitrage-calculator](https://tools.stark-bot.com/polymarket-arbitrage-calculator) |
+| Polymarket Multi-Outcome Dutch-Book Calculator | Checks whether the sum of Yes prices across outcomes is below $1.00 and sizes the locked-profit basket | [polymarket-dutch-book-calculator](https://tools.stark-bot.com/polymarket-dutch-book-calculator) |
+| Polymarket 90–99¢ Certainty APR Calculator | Annualized yield and tail-risk for buying near-certain outcomes close to expiry | [polymarket-certainty-apr-calculator](https://tools.stark-bot.com/polymarket-certainty-apr-calculator) |
 
 ### Portfolio, DeFi & airdrops
 
@@ -89,6 +99,7 @@ All **26 free tools** at [tools.stark-bot.com](https://tools.stark-bot.com) run 
 |------|------------------|------|
 | Crypto Capital Gains & Tax Estimator | Capital gains, TDS and net after-tax profit (US, India, UK) | [crypto-tax-calculator](https://tools.stark-bot.com/crypto-tax-calculator) |
 | India Crypto Tax (30% VDA + 1% TDS) | Tax on VDA gains under Section 115BBH, 1% TDS under Section 194S, and net profit | [india-crypto-tax-calculator](https://tools.stark-bot.com/india-crypto-tax-calculator) |
+| India 1% Crypto TDS Calculator (Section 194S) | 1% TDS deducted on crypto transfers, 30% + 4% cess VDA tax and net proceeds | [india-crypto-1-percent-tds-calculator](https://tools.stark-bot.com/india-crypto-1-percent-tds-calculator) |
 
 ### Creators
 
@@ -183,8 +194,18 @@ Prefer working offline in a spreadsheet? The same math is available as ready-to-
 | Product | Price | What's inside | Link |
 |---------|-------|---------------|------|
 | StaRK Perp Position Sizer (Lite) | $0+ (pay what you want) | Risk-based perp position sizing, stop-loss and liquidation estimates in a single lightweight workbook | [perp-sizer-lite](https://starksystems.gumroad.com/l/perp-sizer-lite) |
+| StaRK Polymarket & Prediction Market Edge Workbook | $12 | 6 linked sheets (1,297 live formulas, 0 macros, Excel + Google Sheets) for Polymarket edge, sizing and arbitrage math | [polymarket-edge-workbook](https://starksystems.gumroad.com/l/polymarket-edge-workbook) |
+| StaRK Perp Funding Arb & Delta-Neutral Tracker | $14 | Delta-neutral perp funding-rate arbitrage workbook plus a 5-page risk playbook for Hyperliquid, Lighter (0% fees), Bybit, dYdX v4 and Arcus | [perp-funding-arb-tracker](https://starksystems.gumroad.com/l/perp-funding-arb-tracker) |
 | StaRK India Crypto Tax & 1% TDS Tracker (FY 2026–27) | $15 | 3-tab Section 115BBH / 194S workbook plus a 4-page quick guide for Indian crypto gains and TDS | [india-crypto-tax-tracker](https://starksystems.gumroad.com/l/india-crypto-tax-tracker) |
 | StaRK Quant Trader Toolkit (v1.0) | $19 | 4-workbook suite with a 50-row Perp Trade Journal, equity curve dashboard and Polymarket Brier-score tracker, plus a 7-page Quant Risk Playbook PDF (0 macros) | [stark-quant-toolkit](https://starksystems.gumroad.com/l/stark-quant-toolkit) |
+
+Use code `STARK10` for 10% off the StaRK Quant Trader Toolkit.
+
+## Technical deep-dives
+
+- [How 0% Fees Change Crypto Perp Funding Rate Arbitrage: Hyperliquid vs Lighter Math + Free Live Scanner (Dev.to)](https://dev.to/starksystems/how-0-fees-change-crypto-perp-funding-rate-arbitrage-hyperliquid-vs-lighter-math-free-live-k3p)
+- [Two Prediction-Market Edges Most Traders Miss: Multi-Outcome Dutch-Book Arbitrage and 90–99¢ Certainty Yields (Medium)](https://medium.com/@jamesadams2998/two-prediction-market-edges-most-traders-miss-multi-outcome-dutch-book-arbitrage-and-90-99c-e08a282b972e)
+- [India Crypto Tax Math Explained: Section 115BBH (30% + 4% Cess), 1% TDS (Section 194S) (Medium)](https://medium.com/@jamesadams2998/india-crypto-tax-math-explained-section-115bbh-30-4-cess-1-tds-section-194s-and-why-0ddccce6b39d)
 
 ## License
 
