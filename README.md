@@ -112,3 +112,9 @@ These formulas are for education and research only and are not financial, tax, o
 ## License
 
 [MIT](LICENSE) © 2026 StaRK Systems
+
+## Offline Excel & Google Sheets Toolkit ($19)
+
+Want these formulas inside ready-to-use **Microsoft Excel & Google Sheets** workbooks with a 50-row Perp Trade Journal, Equity Curve dashboard, Polymarket Brier-Score tracker, and a 7-page Quant Risk Playbook PDF?
+
+👉 **[StaRK Quant Trader Toolkit (v1.0) — $19 on Gumroad](https://starksystems.gumroad.com/l/stark-quant-toolkit)** (1,668 audited formulas, 0 macros, one-time purchase).
