@@ -4,6 +4,15 @@ Zero-dependency JavaScript & Python formulas for crypto perpetuals, prediction m
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+## 🔗 Quick links
+
+| | |
+|---|---|
+| 📈 **Live web scanners & 40+ free tools** | [tools.stark-bot.com](https://tools.stark-bot.com): funding-rate arb, Polymarket Dutch-book, perp OI & basis and liquidation-risk scanners, plus free quant calculators |
+| 🔔 **Instant Telegram funding & Polymarket alerts** | [@Starkquantalerts_bot](https://t.me/Starkquantalerts_bot) · delayed public feed: [@starkquantfeed](https://t.me/starkquantfeed) |
+| 📝 **Full $0/mo architecture playbook** | [How We Built a $0/mo Crypto Quant Tools & Alerts Stack](https://stark-bot.com/blog/zero-dollar-crypto-quant-stack/) · more at [stark-bot.com/blog](https://stark-bot.com/blog/) |
+| 🛠️ **Custom quant bot builds** | [stark-bot.com/services](https://stark-bot.com/services/): custom quant / trading bots, alert infrastructure and AI voice agents |
+
 > ### 🆕 StaRK All-Access Quant Bundle v1: $39 (save 35%)
 > Every StaRK Systems spreadsheet in one download: **all 8 Excel/Google Sheets workbooks + 4 PDF playbooks** (perps, funding arb, Polymarket, India crypto tax). Bought separately, the 5 products cost $60.
 > **[→ Get the All-Access Quant Bundle on Gumroad](https://starksystems.gumroad.com/l/all-access-quant-bundle)**
