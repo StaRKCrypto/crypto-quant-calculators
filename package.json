@@ -14,7 +14,8 @@
   ],
   "scripts": {
     "test": "node js/test.js",
-    "test:python": "python3 -m unittest python/test_calculators.py"
+    "test:python": "python3 -m unittest python/test_calculators.py",
+    "test:package": "PYTHONPATH=src python3 -m unittest tests/test_original.py && PYTHONPATH=src python3 -m pytest tests"
   },
   "keywords": [
     "crypto",

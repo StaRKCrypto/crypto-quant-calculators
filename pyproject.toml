@@ -1,0 +1,73 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stark-quant"
+version = "1.0.0"
+description = "Zero-dependency, fully typed quant formulas for crypto perpetuals, funding, liquidation, Kelly sizing, Polymarket, DeFi, DCA, tax and CAGR - the math behind tools.stark-bot.com."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "StaRK Systems" }]
+requires-python = ">=3.8"
+keywords = [
+  "crypto",
+  "perpetuals",
+  "funding-rate",
+  "liquidation",
+  "kelly-criterion",
+  "polymarket",
+  "prediction-markets",
+  "quant",
+  "trading",
+  "defi",
+  "impermanent-loss",
+  "dca",
+  "position-size",
+  "cagr",
+  "crypto-tax",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Office/Business :: Financial :: Investment",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://tools.stark-bot.com"
+Documentation = "https://tools.stark-bot.com"
+Repository = "https://github.com/StaRKCrypto/crypto-quant-calculators"
+Issues = "https://github.com/StaRKCrypto/crypto-quant-calculators/issues"
+"Spreadsheet Toolkits" = "https://starksystems.gumroad.com"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stark_quant"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/tests",
+  "/README.md",
+  "/LICENSE",
+  "/pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
