@@ -1,8 +1,67 @@
 # stark-crypto-quant-calculators
 
-Zero-dependency JavaScript & Python formulas for crypto perpetuals, prediction markets, DeFi, and portfolio risk — powering the free web calculators at tools.stark-bot.com.
+Zero-dependency JavaScript and Python formulas for crypto perpetuals, prediction markets, DeFi, and portfolio risk. These are the same pure-math functions that power the free web calculators at [tools.stark-bot.com](https://tools.stark-bot.com).
 
+[![PyPI](https://img.shields.io/pypi/v/stark-quant.svg)](https://pypi.org/project/stark-quant/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+Pure functions, no runtime dependencies, no network calls. Every formula matches the live calculator it links to, so results are identical to [tools.stark-bot.com](https://tools.stark-bot.com).
+
+- **Python** (`pip install stark-quant`, source in `src/stark_quant`): all 15 calculators. Python 3.8+, fully typed.
+- **JavaScript** (`js/calculators.js`): all 15 calculators. Works in Node.js (CommonJS) and in the browser (`window.StaRKQuant`).
+- **Standalone Python module** (`python/calculators.py`): the original in-repo formulas, kept so existing imports and tests keep working.
+
+## Install
+
+```bash
+pip install stark-quant
+```
+
+## Usage
+
+```python
+from stark_quant import kelly_criterion, perp_liquidation, funding_rate
+
+# Quarter-Kelly stake: market prices YES at 50c, you estimate 60%
+k = kelly_criterion(market_price_cents=50, true_prob_pct=60, bankroll=1000, kelly_mult=0.25)
+print(round(k["bet_size"], 2))  # 50.0
+
+# Liquidation price of a 10x long
+liq = perp_liquidation(balance=10000, risk_pct=1, entry=100, stop_loss=95, leverage=10)
+print(liq["liq_price"], liq["qty"])  # 90.5 20.0
+
+# Funding cost of holding a long for 30 days at +0.01% per 8h
+f = funding_rate(notional=10000, funding_rate_pct=0.01, holding_days=30, side="long")
+print(f["total_cashflow"], f["annualized_apr_pct"])  # -90.0 10.95
+```
+
+Python functions take keyword or positional arguments and return a `dict` with an `"error"` key (`None` on success).
+
+### JavaScript
+
+Clone this repository to use the JavaScript library:
+
+```bash
+git clone https://github.com/StaRKCrypto/crypto-quant-calculators.git
+cd crypto-quant-calculators
+npm test
+```
+
+```js
+const q = require("./js/calculators.js");
+
+// Quarter-Kelly stake: market prices YES at 50c, you estimate 60%
+const k = q.kellyCriterion({ marketPriceCents: 50, trueProbPct: 60, bankroll: 1000, kellyMult: 0.25 });
+console.log(k.betSize); // 50
+
+// Liquidation price of a 10x long
+const liq = q.perpLiquidation({ side: "long", balance: 10000, riskPct: 1, entry: 100, stopLoss: 95, leverage: 10 });
+console.log(liq.liqPrice, liq.qty); // 90.5, 20
+```
+
+In the browser: `<script src="js/calculators.js"></script>` then use `StaRKQuant.fundingRate({ ... })`.
+
+Every JS function takes one options object and returns an object with `error` (`null` on success, otherwise a message).
 
 ## 🔗 Quick links
 
@@ -19,14 +78,9 @@ Zero-dependency JavaScript & Python formulas for crypto perpetuals, prediction m
 >
 > **Cross-venue funding arb:** match every perp listed on 2+ venues and rank the best delta-neutral long/short pairs by net APR after fees → [Live Cross-Venue Perp Funding Arbitrage Matrix](https://tools.stark-bot.com/live-funding-arb-matrix) (1,262 markets, 263 matched cross-venue pairs)
 
-Pure functions, no runtime dependencies, no network calls. Every formula matches the live calculator it links to, so results are identical to [tools.stark-bot.com](https://tools.stark-bot.com).
-
-- **JavaScript** (`js/calculators.js`): all 15 calculators. Works in Node.js (CommonJS) and in the browser (`window.StaRKQuant`).
-- **Python** (`python/calculators.py`): the 9 core quant formulas, with docstrings.
-
 ## Library formulas
 
-The JavaScript library implements the 15 core calculators below; the Python library implements the 9 core quant formulas.
+The JavaScript library and the Python `stark-quant` package implement the 15 core calculators below.
 
 | # | Calculator | What it computes | Formula summary | Live tool |
 |---|------------|------------------|-----------------|-----------|
@@ -127,26 +181,12 @@ All **40+ free tools** at [tools.stark-bot.com](https://tools.stark-bot.com), in
 |------|------------------|------|
 | AI Media & Video Pipeline Cost Estimator | Monthly cost of a paid AI media stack vs a free/open-source stack | [ai-media-cost-calculator](https://tools.stark-bot.com/ai-media-cost-calculator) |
 
-## Quick start
+## More examples
 
 ### JavaScript
 
-```bash
-git clone https://github.com/StaRKCrypto/crypto-quant-calculators.git
-cd crypto-quant-calculators
-npm test
-```
-
 ```js
 const q = require("./js/calculators.js");
-
-// Quarter-Kelly stake: market prices YES at 50c, you estimate 60%
-const k = q.kellyCriterion({ marketPriceCents: 50, trueProbPct: 60, bankroll: 1000, kellyMult: 0.25 });
-console.log(k.betSize); // 50
-
-// Liquidation price of a 10x long
-const liq = q.perpLiquidation({ side: "long", balance: 10000, riskPct: 1, entry: 100, stopLoss: 95, leverage: 10 });
-console.log(liq.liqPrice, liq.qty); // 90.5, 20
 
 // Impermanent loss after a 2x price move
 console.log(q.impermanentLoss({ depositUsd: 10000, tokenAChangePct: 100, tokenBChangePct: 0 }).ilPct); // ≈ -5.72
@@ -155,11 +195,9 @@ console.log(q.impermanentLoss({ depositUsd: 10000, tokenAChangePct: 100, tokenBC
 q.calculators["crypto-cagr-calculator"]({ initialValue: 1000, finalValue: 8000, years: 3 }).cagrPct; // 100
 ```
 
-In the browser: `<script src="js/calculators.js"></script>` then use `StaRKQuant.fundingRate({ ... })`.
+### Standalone Python module
 
-Every JS function takes one options object and returns an object with `error` (`null` on success, otherwise a message).
-
-### Python
+The original `python/calculators.py` module is still importable without installing the package:
 
 ```bash
 python3 -m unittest python/test_calculators.py
@@ -180,13 +218,13 @@ arb = c.polymarket_arbitrage(yes_price=0.48, no_price=0.49, stake=970)
 print(arb["is_arb"], arb["net_profit"])  # True, 30.0
 ```
 
-Python functions take keyword or positional arguments and return a `dict` with an `"error"` key.
-
 ## Tests
 
 ```bash
 npm test                                        # node js/test.js
 python3 -m unittest python/test_calculators.py  # or: npm run test:python
+PYTHONPATH=src python3 -m unittest tests/test_original.py
+PYTHONPATH=src python3 -m pytest tests          # stark-quant package tests
 ```
 
 ## Units
