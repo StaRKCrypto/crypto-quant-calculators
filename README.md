@@ -5,6 +5,13 @@ Zero-dependency JavaScript and Python formulas for crypto perpetuals, prediction
 [![PyPI](https://img.shields.io/pypi/v/stark-quant.svg)](https://pypi.org/project/stark-quant/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+<p align="center">
+  <img src="assets/cqc-python.gif" alt="Using stark-quant from Python: Kelly stake, liquidation price and funding cost" width="820">
+</p>
+<p align="center">
+  <img src="assets/tools-hub.png" alt="The free web calculators at tools.stark-bot.com that use these formulas" width="900">
+</p>
+
 Pure functions, no runtime dependencies, no network calls. Every formula matches the live calculator it links to, so results are identical to [tools.stark-bot.com](https://tools.stark-bot.com).
 
 - **Python** (`pip install stark-quant`, source in `src/stark_quant`): all 15 calculators. Python 3.8+, fully typed.
@@ -265,6 +272,16 @@ Use code `STARK10` for 10% off the StaRK Quant Trader Toolkit.
 - [How 0% Fees Change Crypto Perp Funding Rate Arbitrage: Hyperliquid vs Lighter Math + Free Live Scanner (Dev.to)](https://dev.to/starksystems/how-0-fees-change-crypto-perp-funding-rate-arbitrage-hyperliquid-vs-lighter-math-free-live-k3p)
 - [Two Prediction-Market Edges Most Traders Miss: Multi-Outcome Dutch-Book Arbitrage and 90–99¢ Certainty Yields (Medium)](https://medium.com/@jamesadams2998/two-prediction-market-edges-most-traders-miss-multi-outcome-dutch-book-arbitrage-and-90-99c-e08a282b972e)
 - [India Crypto Tax Math Explained: Section 115BBH (30% + 4% Cess), 1% TDS (Section 194S) (Medium)](https://medium.com/@jamesadams2998/india-crypto-tax-math-explained-section-115bbh-30-4-cess-1-tds-section-194s-and-why-0ddccce6b39d)
+
+## Contributing
+
+Issues and pull requests are welcome. A few scoped starter tasks are labelled [good first issue](https://github.com/StaRKCrypto/crypto-quant-calculators/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22):
+
+- [#1 Add TypeScript type definitions](https://github.com/StaRKCrypto/crypto-quant-calculators/issues/1)
+- [#2 Port the remaining 6 JS calculators to Python](https://github.com/StaRKCrypto/crypto-quant-calculators/issues/2)
+- [#3 Add a GitHub Actions CI workflow](https://github.com/StaRKCrypto/crypto-quant-calculators/issues/3)
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to run the tests.
 
 ## License
 
